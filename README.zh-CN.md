@@ -83,5 +83,8 @@
 ## 预编译版本下载
 前往 [GitHub Releases](https://github.com/Jaylin-P/SWAT-4-Smooth-Interpolation-Plugin/releases) 直接下载编译好的 `ddraw.dll` 与配置包。
 
+## 问题反馈
+如在使用过程中遇到任何问题，请发送邮件反馈至 [support@swat4.cn](mailto:support@swat4.cn)（如有辅佐说明的附件，例如截图、录屏、`Swat4Smooth.log` 日志等，请一并带上）。
+
 ## 开源协议
 本项目基于 [MIT License](LICENSE) 开源。
