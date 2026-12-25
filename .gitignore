@@ -1,0 +1,16 @@
+# Compiled binaries (published via GitHub Releases)
+*.dll
+*.exe
+*.lib
+*.obj
+*.exp
+*.pdb
+*.o
+*.zip
+
+# Runtime logs & OS/IDE files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
