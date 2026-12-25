@@ -82,5 +82,8 @@ Complete C++ source code is included under `src/`. With [Zig](https://ziglang.or
 ## Prebuilt Binaries
 Download the ready-to-use `ddraw.dll` package from [GitHub Releases](https://github.com/Jaylin-P/SWAT-4-Smooth-Interpolation-Plugin/releases).
 
+## Feedback & Support
+If you encounter any issues or bugs, please send feedback to [support@swat4.cn](mailto:support@swat4.cn) — and please attach any supporting files (such as screenshots, clips, `Swat4Smooth.log`, or reproduction steps) if available.
+
 ## License
 Released under the [MIT License](LICENSE).
